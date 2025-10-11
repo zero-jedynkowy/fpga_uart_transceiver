@@ -1,0 +1,39 @@
+//
+//Written by GowinSynthesis
+//Tool Version "V1.9.10.03 Education (64-bit)"
+//Fri Oct 10 19:50:09 2025
+
+//Source file index table:
+//file0 "\D:/projekty/fpga_uart_transceiver/vhdl/src/main.vhd"
+//file1 "\D:/projekty/fpga_uart_transceiver/vhdl/src/uart_tx.vhd"
+`pragma protect begin_protected
+`pragma protect version="2.3"
+`pragma protect author="default"
+`pragma protect author_info="default"
+`pragma protect encrypt_agent="GOWIN"
+`pragma protect encrypt_agent_info="GOWIN Encrypt Version 2.3"
+
+`pragma protect encoding=(enctype="base64", line_length=76, bytes=256)
+`pragma protect key_keyowner="GOWIN",key_keyname="GWK2023-09",key_method="rsa"
+`pragma protect key_block
+NKHOuQSnk1ZZxdhqzAfrXTrrUJ/gxfztfgLBsitLFaCpz0V3MNVfOpGz/iHeguRIhFbyCxuFvDPj
+Ue6A08eX7kAIOVuWzOLgGkdQJ4qv+MBpvPrdPfTDys8EswND50LvqRbjTG10zz105LFzkTCeIHRf
+1pScb3tMjIaiAj/YRyv7IlKq2rPScamfGIYfsdPQOHzuL9QIgkI85BG4Jpj7deBBw+EcrXAYCS/u
+fgwmV5qZdS9cQiCQFQvwLS1MiUwq9UpFHUW7uMHbyfSJjexD8wOZAGAv7ARMVLjHwoB7yvrcSZG+
+jzig3CUhLsXWfQphIUByrvb4ugC8pLGjHUnknA==
+
+`pragma protect encoding=(enctype="base64", line_length=76, bytes=480)
+`pragma protect data_keyowner="default-ip-vendor"
+`pragma protect data_keyname="default-ip-key"
+`pragma protect data_method="aes128-cfb"
+`pragma protect data_block
+ShgQdgnvjiyOpd4qFNc2lXWwKODnDeScN+/+4fElVGAmyJ4sxkM9BidgPlz2cyDIlFUi3eG1WPNw
+8c7upHBRdpA8XWqftq3Z2WcIf5NwTc2R9vegilFgROk2VRqfM7VrnfW62/xReaMt+9pJJb0ja+TO
+JCuK70/wI/EVb3/Hk5jyyI9XtZTAsxYaAKoTNco1DQNew4o9Rp544yrIWAYiZA1RHxyA/28YS4Z+
+RZYUFy+cje32Z01DRXIJqEj2Eg6acGo4Z6nBuW68J/iaKuZA83J+4T5p2ey2dUWK6XG+14oMjLI7
+Nbr4YtN3Gi2OwZVzJGnEjG7ADBQFG0mlacZ1S/DlJu7SyQibsbMPtM5XnE66zve+dZ7b4F7eZDn/
+w0w7FVqqvdfaqNquyMc2Zby52RmkwKPyzGHFPi090BXqVT7uEf8a6bjVRdKuZZHDmzt4+vgfletT
+WNgXMQbU4yNGS9Z2xsOnsBeOn3hLvHtqjNfGgvgXtscpoPHtMyXWZ4RRKi7qbHRsZJHvVXH42Wvg
+v2ZCMjPZ0nqRmU9VZTE2Yrc/RpiqL8wDHVlYA6mCIQfoRIkvHhFAK6+hWHj6htIJtS1wzDbFiLJZ
+E05fbYCeNu2lM9fWXiHoUv2Mfg0qKwgF
+`pragma protect end_protected

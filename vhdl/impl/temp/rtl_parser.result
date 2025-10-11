@@ -1,0 +1,20 @@
+[
+ {
+  "InstFile" : "D:/projekty/fpga_uart_transceiver/vhdl/src/main.vhd",
+  "InstLine" : 4,
+  "InstName" : "main",
+  "ModuleFile" : "D:/projekty/fpga_uart_transceiver/vhdl/src/main.vhd",
+  "ModuleLine" : 4,
+  "ModuleName" : "main",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/projekty/fpga_uart_transceiver/vhdl/src/main.vhd",
+    "InstLine" : 26,
+    "InstName" : "tx",
+    "ModuleFile" : "D:/projekty/fpga_uart_transceiver/vhdl/src/uart_tx.vhd",
+    "ModuleLine" : 4,
+    "ModuleName" : "uart_tx"
+   }
+  ]
+ }
+]

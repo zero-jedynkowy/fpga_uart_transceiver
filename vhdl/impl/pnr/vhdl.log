@@ -1,0 +1,29 @@
+Reading netlist file: "D:\projekty\fpga_uart_transceiver\vhdl\impl\gwsynthesis\vhdl.vg"
+Parsing netlist file "D:\projekty\fpga_uart_transceiver\vhdl\impl\gwsynthesis\vhdl.vg" completed
+Processing netlist completed
+Reading constraint file: "D:\projekty\fpga_uart_transceiver\vhdl\src\vhdl.cst"
+Physical Constraint parsed completed
+Running placement......
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Running power analysis......
+[100%] Power analysis completed
+Generate file "D:\projekty\fpga_uart_transceiver\vhdl\impl\pnr\vhdl.power.html" completed
+Generate file "D:\projekty\fpga_uart_transceiver\vhdl\impl\pnr\vhdl.pin.html" completed
+Generate file "D:\projekty\fpga_uart_transceiver\vhdl\impl\pnr\vhdl.rpt.html" completed
+Generate file "D:\projekty\fpga_uart_transceiver\vhdl\impl\pnr\vhdl.rpt.txt" completed
+Generate file "D:\projekty\fpga_uart_transceiver\vhdl\impl\pnr\vhdl.tr.html" completed
+Fri Oct 10 19:50:13 2025
+
