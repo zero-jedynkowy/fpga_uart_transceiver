@@ -41,7 +41,7 @@ begin
             if my_busy = '0' then
                 case index is
                 when 1 =>
-                    my_data <= "01100001";
+                    my_data <= "01100001 ";
                 when 2 =>
                     my_data <= "01100010";
                 when 3 =>

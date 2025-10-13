@@ -1,18 +1,16 @@
 GowinSynthesis start
 Running parser ...
 Analyzing VHDL file 'D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx.vhd'
-Analyzing entity 'uart_tx'("D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx.vhd":4)
-Analyzing architecture 'behaviour'("D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx.vhd":15)
-Analyzing VHDL file 'D:\projekty\fpga_uart_transceiver\vhdl\src\main.vhd'
-Analyzing entity 'main'("D:\projekty\fpga_uart_transceiver\vhdl\src\main.vhd":4)
-Analyzing architecture 'behaviour'("D:\projekty\fpga_uart_transceiver\vhdl\src\main.vhd":17)
-WARN  (EX4967) : Cannot read from 'out' object 'my_busy', use 'buffer' or 'inout' instead("D:\projekty\fpga_uart_transceiver\vhdl\src\main.vhd":24)
-WARN  (EX4967) : Cannot read from 'out' object 'my_busy', use 'buffer' or 'inout' instead("D:\projekty\fpga_uart_transceiver\vhdl\src\main.vhd":41)
-Processing 'main(behaviour)'("D:\projekty\fpga_uart_transceiver\vhdl\src\main.vhd":4)
-Processing 'uart_tx(behaviour)'("D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx.vhd":4)
+Analyzing entity 'uart_tx'("D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx.vhd":5)
+Analyzing architecture 'behaviour'("D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx.vhd":19)
+Analyzing VHDL file 'D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx_tester.vhd'
+Analyzing entity 'main'("D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx_tester.vhd":5)
+Analyzing architecture 'behaviour'("D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx_tester.vhd":15)
+Processing 'main(behaviour)'("D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx_tester.vhd":5)
+WARN  (EX4206) : Using initial value for 'my_data_length' since it is never assigned("D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx_tester.vhd":21)
+Processing 'uart_tx(behaviour)'("D:\projekty\fpga_uart_transceiver\vhdl\src\uart_tx.vhd":5)
 NOTE  (EX0101) : Current top module is "main"
 [5%] Running netlist conversion ...
-WARN  (CV0016) : Input my_start is unused("D:\projekty\fpga_uart_transceiver\vhdl\src\main.vhd":9)
 Running device independent optimization ...
 [10%] Optimizing Phase 0 completed
 [15%] Optimizing Phase 1 completed
@@ -28,7 +26,6 @@ Running technical mapping ...
 [75%] Tech-Mapping Phase 2 completed
 [80%] Tech-Mapping Phase 3 completed
 [90%] Tech-Mapping Phase 4 completed
-WARN  (NL0002) : The module "uart_tx" instantiated to "tx" is swept in optimizing("D:\projekty\fpga_uart_transceiver\vhdl\src\main.vhd":26)
 [95%] Generate netlist file "D:\projekty\fpga_uart_transceiver\vhdl\impl\gwsynthesis\vhdl.vg" completed
 [100%] Generate report file "D:\projekty\fpga_uart_transceiver\vhdl\impl\gwsynthesis\vhdl_syn.rpt.html" completed
 GowinSynthesis finish

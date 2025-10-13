@@ -3,12 +3,12 @@
  "Files" : [
   {
    "Library" : "work",
-   "Path" : "D:/projekty/fpga_uart_transceiver/vhdl/src/main.vhd",
+   "Path" : "D:/projekty/fpga_uart_transceiver/vhdl/src/uart_tx.vhd",
    "Type" : "vhdl"
   },
   {
    "Library" : "work",
-   "Path" : "D:/projekty/fpga_uart_transceiver/vhdl/src/uart_tx.vhd",
+   "Path" : "D:/projekty/fpga_uart_transceiver/vhdl/src/uart_tx_tester.vhd",
    "Type" : "vhdl"
   }
  ],

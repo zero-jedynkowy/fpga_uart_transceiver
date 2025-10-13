@@ -1,2 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Module name="main"/>
+<Module name="main" Register="1" Lut="1" T_Register="46(1)" T_Alu="31(0)" T_Lut="39(1)">
+ <SubModule name="tx" Register="45" Alu="31" Lut="38" T_Register="45(45)" T_Alu="31(31)" T_Lut="38(38)"/>
+</Module>
